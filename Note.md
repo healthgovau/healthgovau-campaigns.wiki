@@ -4,8 +4,8 @@ Breakpoints and picture modules are used to generate <picture> tags for image fi
 # Tokens
 Since Media module failed to generate the token for image files (or we can try again later), the simplest way for site builder to create inline image in blocks or node body area is to use FULL HTML format and have the token in the image path:
 ```
-    <img src="[theme-path]/images/gmym/example.png">
-    <img src="/sites/all/themes/healthgovau-theme/images/gmym/example.png">
+    <img src="_[theme-path]_/images/gmym/example.png">
+    <img src="_/sites/all/themes/healthgovau-theme_/images/gmym/example.png">
 ```
 
 # Google tag manager
